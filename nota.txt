@@ -1,0 +1,60 @@
+// Crear una carpeta
+mkdir name
+
+// Crear un archivo
+touch name
+
+// Cambiar carpeta
+cd ruta {
+  cd ..  // devolverse
+  cd .   // aqui mismo
+  cd ./  // dentro de
+}
+
+// Listar
+ls
+
+// Borrar
+rm     // archivos
+rm -r  // carpetas
+
+
+// Git
+U   // Indefinido
+A   // Agregado
+M   // Modificado
+    // Sin modificaciones
+
+git init       // Iniciar el repositorio
+
+
+git add name   // Agregar un archivo al repositorio
+git add .      // Agregar todos los archivos al repositorio
+
+git commit -m "Label"  // Tomar y nombrar una screenshot
+
+git branch     // Crear una rama
+git branch -m  // Nombrar una rama
+git checkout   // Cambiar de rama
+
+git remote origin add             // Conexion a repositorio GitHub
+git push -u origin (name_branch)  // Subir cambios
+git pull                          // Descargar update del repositorio
+
+
+// Node
+node init  // Iniciar proyecto Node
+npm i      // Instalar dependencia de produccion
+npm i -d   // Instalar dependencia de desarrollo
+npm run    // Ejecutar script
+
+Para instalar dependencias es:
+npm i nombre
+npm i nombre -D
+para borrar dependencias:
+npm r nombre
+npm r nombre -D
+
+// actividad
+
+Crear una API estandar con un sistema CRUD que contenga mascotas empleados y clientes. crear las rutas de acceso a cada una de ellas y devolver una informacion que haga referencia a estas.
